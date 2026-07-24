@@ -1,0 +1,8 @@
+# wrangler local state / build cache
+.wrangler/
+
+# scratch screenshots and probe files used while testing
+.tmp-*.html
+.s*.png
+.shot-*.png
+.live.png
